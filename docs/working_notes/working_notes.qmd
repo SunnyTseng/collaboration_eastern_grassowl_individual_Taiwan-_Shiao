@@ -316,6 +316,62 @@ editor: visual
 
 -   Figures update
 
+## Dec.18 Meeting notes
+
+### Update
+
+-   All the progress were summarized in this [Manuscript](https://docs.google.com/document/d/1d95BNSJNYFym8MMSng6J-aQM2509_GXIT-1fkGqpkzs/edit?usp=sharing).
+
+-   Workflow
+
+    -   Extract audio from video, with metadata
+
+    -   (Analysis A)
+
+    -   Extract clips of sounds from audio (by BirdNET GUI)
+
+    -   Extract BirdNET embedding from each vocalization for each owls
+
+    -   Run multi-variance analysis to see the similarity
+
+    -   (Analysis B)
+
+    -   Train, and test the customized model using two methods: temporal & cross validation
+
+    -   Temporal can show the pratical use of models for future years
+
+    -   Cross validation can see the optimal performance of models
+
+-   Manuscript
+
+    -   Summarized the number of owl vocalizations, the use of the site of each owls
+
+    -   The embedding space showed overlap between individuals
+
+    -   The temporal validation shows balanced accuracy of 57.3% (pretty low!)
+
+    -   The cross validation shows balanced accuracy of 72.3% (not too bad!)
+
+    -   But this means the models trained in previous years might not be that useful for future years prediction...
+
+-   Received compensation
+
+    -   26,521 TWD (Oct.29)
+
+    -   26,910 TWD (Nov.16)
+
+    -   458 TWD (Dec.8)
+
+### How to continue
+
+-   Variation across the seasons within individual?
+
+-   Individuals appears in the same site showed stronger overlap in embedding / prediction errors?
+
+-   Any other directions would like to explore.
+
+-   Continue to work?
+
 ## Big Picture
 
 1.  Extract audio from video, with metadata
